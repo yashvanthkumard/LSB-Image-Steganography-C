@@ -1,0 +1,6 @@
+a.out
+*.o
+stego.bmp
+default.bmp
+default.txt
+decode.txt
